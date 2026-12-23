@@ -1,6 +1,6 @@
 # Foldscript
 
-Part of the **Foldverse** project.
+Part of the [Foldverse](https://github.com/aurora-mm/Foldverse) project.
 
 In Foldverse, main characters are connected telepathically and their thoughts bleed through to one another. Foldscript is a tool for writing those moments. It turns them into glitches in the text itself. A word arrives from another mind, slips away halfway through a thought or passes between two people without being said.
 
