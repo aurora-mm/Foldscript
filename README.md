@@ -43,7 +43,11 @@ she looked at me. ·○⁀·˙⠂⠒⠒⠂··∘⊸○·˙ i looked away.
 - Drafts save automatically to the browser's local storage. They are not uploaded anywhere.
 - **Focus** opens a distraction-free reading view. **Breathe** replays the text as it comes through. This animation is visual only and does not change the text.
 
-## Fonts
+## License
+
+MIT.
+
+### Fonts
 
 Prose is set in EB Garamond. The signal comes from two small bundled subsets:
 
