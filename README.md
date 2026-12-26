@@ -15,7 +15,7 @@ Everything it produces is plain Unicode text. Copy it or export it as UTF-8 `.tx
 | Transition | On the page |
 | --- | --- |
 | **dissolve & return** | the word breaks up into signal, then comes back |
-| **bleedthrough** | a word surfaces from someone else's mind |
+| **bleedthrough** | the word breaks up and returns in the folded font |
 | **emerge** | signal gathers into the word | 
 | **dissolve** | the word breaks up into signal | 
 | **centre** | the word stays in the folded font, with full trails on both sides | 
