@@ -1,0 +1,373 @@
+{
+  "mode": "url",
+  "inputDisplay": "aurora-mm.github.io",
+  "fetchInfo": {
+    "sourceCount": 1,
+    "totalBytes": 729,
+    "finalUrl": "https://aurora-mm.github.io/Foldscript/",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "detection": {
+    "probabilities": {
+      "ai": 0,
+      "human": 100,
+      "cms": 0,
+      "hybrid": 0
+    },
+    "classification": "human",
+    "classificationLabel": "Human Coded",
+    "confidence": "medium",
+    "verdictText": "This site shows characteristics consistent with hand-written, human-authored code (Hosted on GitHub Pages), with 100% probability at moderate confidence. No definitive AI-tool or CMS fingerprints were found.",
+    "reasons": [
+      "Hosted on GitHub Pages: GitHub Pages hosting detected"
+    ],
+    "positiveSignals": [
+      {
+        "id": "hosting-github-pages",
+        "name": "Hosted on GitHub Pages",
+        "description": "Detects GitHub Pages hosting — common for personal/developer sites and static exports, weak human-lean signal.",
+        "category": "Hosting Analysis",
+        "confidence": "medium",
+        "falsePositiveRisk": "medium",
+        "priority": 2,
+        "weight": 8,
+        "evidence": [
+          "GitHub Pages hosting detected"
+        ],
+        "votes": {
+          "human": 0.1
+        },
+        "suppresses": {},
+        "meta": {
+          "technology": {
+            "name": "GitHub Pages"
+          }
+        }
+      }
+    ],
+    "negativeSignals": [],
+    "allTriggeredSignals": [
+      {
+        "id": "hosting-github-pages",
+        "name": "Hosted on GitHub Pages",
+        "description": "Detects GitHub Pages hosting — common for personal/developer sites and static exports, weak human-lean signal.",
+        "category": "Hosting Analysis",
+        "confidence": "medium",
+        "falsePositiveRisk": "medium",
+        "priority": 2,
+        "weight": 8,
+        "evidence": [
+          "GitHub Pages hosting detected"
+        ],
+        "votes": {
+          "human": 0.1
+        },
+        "suppresses": {},
+        "meta": {
+          "technology": {
+            "name": "GitHub Pages"
+          }
+        }
+      }
+    ],
+    "detectedTechnologies": [
+      {
+        "name": "GitHub Pages",
+        "category": "Hosting Analysis",
+        "evidence": [
+          "GitHub Pages hosting detected"
+        ]
+      }
+    ],
+    "aiImageFindings": [],
+    "totalSignalsEvaluated": 77,
+    "totalSignalsTriggered": 1
+  },
+  "analyzers": {
+    "inlineCode": {
+      "score": 0,
+      "severity": "Clean",
+      "details": {
+        "inline_scripts": 0,
+        "inline_styles": 0,
+        "inline_events": 0,
+        "html_comments": 0,
+        "ai_comments_in_inline": 0,
+        "console_logs_inline": 0,
+        "data_testid": 0,
+        "breakdown": {
+          "inlineScriptScore": 0,
+          "inlineStyleScore": 0,
+          "eventHandlerScore": 0,
+          "commentScore": 0,
+          "aiCommentScore": 0,
+          "consoleScore": 0,
+          "testidScore": 0
+        }
+      }
+    },
+    "cssQuality": {
+      "score": 0,
+      "severity": "Clean",
+      "details": {
+        "heavy_utility_elements": 0,
+        "long_class_count": 0,
+        "long_class_names": [],
+        "important_count": 0,
+        "duplicate_props": 0,
+        "font_count": 0,
+        "font_list": [],
+        "generic_css_vars": 0,
+        "all_colors": [],
+        "breakdown": {
+          "heavyUtilityScore": 0,
+          "longClassScore": 0,
+          "importantScore": 0,
+          "duplicateScore": 0,
+          "fontScore": 0,
+          "genericVarScore": 0
+        }
+      }
+    },
+    "htmlStructure": {
+      "score": 66,
+      "severity": "Heavy",
+      "details": {
+        "semantic_percentage": 0,
+        "semantic_count": {
+          "nav": 0,
+          "main": 0,
+          "article": 0,
+          "section": 0,
+          "aside": 0,
+          "header": 0,
+          "footer": 0,
+          "figure": 0,
+          "figcaption": 0,
+          "time": 0,
+          "address": 0
+        },
+        "div_count": 1,
+        "max_div_depth": 1,
+        "empty_elements": 1,
+        "missing_landmarks": {
+          "main": true,
+          "nav": true,
+          "footer": true
+        },
+        "aria_attributes": 0,
+        "heading_counts": [
+          {
+            "level": 1,
+            "count": 0
+          },
+          {
+            "level": 2,
+            "count": 0
+          },
+          {
+            "level": 3,
+            "count": 0
+          },
+          {
+            "level": 4,
+            "count": 0
+          },
+          {
+            "level": 5,
+            "count": 0
+          },
+          {
+            "level": 6,
+            "count": 0
+          }
+        ],
+        "has_h1": false,
+        "heading_levels_skipped": false,
+        "breakdown": {
+          "semanticScore": 30,
+          "divNestScore": 0,
+          "emptyScore": 3,
+          "missingLandmarkScore": 21,
+          "wrapperScore": 12
+        }
+      }
+    },
+    "jsPatterns": {
+      "score": 0,
+      "severity": "Clean",
+      "details": {
+        "generic_names": 0,
+        "generic_names_list": [],
+        "overly_descriptive_count": 0,
+        "overly_descriptive_list": [],
+        "console_logs": 0,
+        "todo_comments": 0,
+        "todo_list": [],
+        "ai_comment_patterns": 0,
+        "ai_comment_list": [],
+        "jsdoc_blocks": 0,
+        "try_catch_count": 0,
+        "event_listeners": 0,
+        "async_funcs": 0,
+        "breakdown": {
+          "namingScore": 0,
+          "longNameScore": 0,
+          "consoleScore": 0,
+          "todoScore": 0,
+          "aiCommentScore": 0
+        }
+      }
+    },
+    "content": {
+      "score": 0,
+      "severity": "Clean",
+      "details": {
+        "word_count": 4,
+        "buzzword_hits": [],
+        "buzzword_total": 0,
+        "filler_hits": [],
+        "filler_total": 0,
+        "vague_ctas_list": [],
+        "vague_ctas": 0,
+        "avg_sentence_length": 4,
+        "sentence_variance": 0,
+        "sentence_distribution": {
+          "<10": 1,
+          "10-19": 0,
+          "20-29": 0,
+          "30-39": 0,
+          "40+": 0
+        },
+        "breakdown": {
+          "buzzwordScore": 0,
+          "fillerScore": 0,
+          "ctaScore": 0,
+          "lowVarianceScore": 0
+        }
+      }
+    },
+    "securityHeaders": {
+      "score": 83,
+      "severity": "Excessive",
+      "details": {
+        "checks": [
+          {
+            "name": "Content-Security-Policy",
+            "present": false,
+            "value": null,
+            "risk": "Missing CSP allows arbitrary script execution — major XSS exposure."
+          },
+          {
+            "name": "X-Frame-Options",
+            "present": false,
+            "value": null,
+            "risk": "Page can be embedded in malicious iframes (clickjacking)."
+          },
+          {
+            "name": "X-Content-Type-Options",
+            "present": false,
+            "value": null,
+            "risk": "Browsers may MIME-sniff and execute unintended content types."
+          },
+          {
+            "name": "Strict-Transport-Security",
+            "present": true,
+            "value": "max-age=31556952",
+            "risk": "Missing HSTS allows HTTP downgrade attacks (MITM)."
+          },
+          {
+            "name": "Referrer-Policy",
+            "present": false,
+            "value": null,
+            "risk": "Full Referer header leaks to third-party requests."
+          },
+          {
+            "name": "Permissions-Policy",
+            "present": false,
+            "value": null,
+            "risk": "No restrictions on camera, microphone, or geolocation APIs."
+          }
+        ],
+        "xss_protection_info": {
+          "name": "X-XSS-Protection",
+          "present": false,
+          "value": null,
+          "risk": "Deprecated header — informational only."
+        },
+        "missing_count": 5,
+        "hsts_max_age": 31556952
+      }
+    },
+    "images": {
+      "score": 0,
+      "severity": "Clean",
+      "details": {
+        "total": 0,
+        "with_alt": 0,
+        "empty_alt": 0,
+        "missing_alt": 0,
+        "generic_alt": 0,
+        "next_image_count": 0,
+        "raw_img_count": 0,
+        "with_dimensions": 0,
+        "no_dimensions_count": 0,
+        "ai_filename_count": 0,
+        "records": [],
+        "breakdown": {
+          "missingAltScore": 0,
+          "genericAltScore": 0,
+          "noWidthHeightScore": 0,
+          "aiFilenameScore": 0
+        }
+      }
+    },
+    "metadata": {
+      "score": 30,
+      "severity": "Moderate",
+      "details": {
+        "title": {
+          "present": true,
+          "value": "Foldscript",
+          "length": 10,
+          "generic": false,
+          "ideal_range": false
+        },
+        "description": {
+          "present": false,
+          "value": null,
+          "length": 0,
+          "ideal_range": false
+        },
+        "generator": {
+          "present": false,
+          "value": null,
+          "is_ai_generator": false
+        },
+        "open_graph": {
+          "title": null,
+          "description": null,
+          "image": null,
+          "missing_count": 3
+        },
+        "twitter": {
+          "card": null,
+          "title": null
+        },
+        "canonical": null,
+        "robots": null,
+        "viewport": "width=device-width, initial-scale=1.0",
+        "favicon": true,
+        "json_ld_count": 0,
+        "breakdown": {
+          "missingTitle": 0,
+          "genericTitle": 0,
+          "missingDescription": 15,
+          "generatorTag": 0,
+          "missingOG": 15
+        }
+      }
+    }
+  },
+  "generatedAt": "2026-12-26T13:07:29.121Z"
+}
