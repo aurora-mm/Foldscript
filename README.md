@@ -2,7 +2,7 @@
 
 Part of the [Foldverse](https://github.com/aurora-mm/Foldverse) project.
 
-In Foldverse, main characters are connected telepathically and their thoughts bleed through to one another. Foldscript is a tool for writing those moments. It turns them into glitches in the text itself. A word arrives from another mind, slips away halfway through a thought or passes between two people without being said.
+In Foldverse, the main characters are connected telepathically and their thoughts bleed through to one another. **Foldscript** is a tool for writing those moments. It turns them into glitches in the text itself. A word arrives from another mind, slips away halfway through a thought or passes between two people without being said.
 
 ```
 i know this room ·◦∘○⠂⠒⠣⠮𝕠̇𝕛𝕒𝕘𝕒again
@@ -15,6 +15,7 @@ Everything it produces is plain Unicode text. Copy it or export it as UTF-8 `.tx
 | Transition | On the page |
 | --- | --- |
 | **dissolve & return** | the word breaks up into signal, then comes back |
+| **bleedthrough** | a word surfaces from someone else's mind |
 | **emerge** | signal gathers into the word | 
 | **dissolve** | the word breaks up into signal | 
 | **centre** | the word stays in the folded font, with full trails on both sides | 
@@ -24,6 +25,7 @@ Everything it produces is plain Unicode text. Copy it or export it as UTF-8 `.tx
 A few of them in use:
 
 ```
+in it i catch a glimpse of 𝕢̈𝕖̣̈⠹⠉◦⟡˙˙ · ˚ ˙˙∘◦⠉⠹𝕖̣̈𝕢̈𝕒𝕖̈𝕒𝕖𝕒 woman.
 i almost had her name𝕟𝕒𝕞𝕖𝕕𝕟𝕖𝕦⠏⠋⠃◦⁀∘⸱...⸱
 and then, ···◦─˚∼⠂⠔⠦⠶𝕢𝕦𝕚𝕖𝕥𝕝𝕪⠶⠦⠴⠂∼˚─◦···, here
 it was ·⠂𝕪𝕠𝕦𝕣 𝕧𝕠𝕚𝕔𝕖⠂· in it
@@ -43,7 +45,7 @@ she looked at me. ·○⁀·˙⠂⠒⠒⠂··∘⊸○·˙ i looked away.
 
 ## Fonts
 
-Prose is set in EB Garamond. The signal comes from two small bundled subsets (about 27 KB together):
+Prose is set in EB Garamond. The signal comes from two small bundled subsets:
 
 - **Foldscript Letters**: STIX Two Math (SIL OFL 1.1). It holds the double-struck letters, their combining marks and the symbols for light, connection and shape, so each damaged letter renders in one font.
 - **Foldscript Braille**: DejaVu Serif. It draws only the raised dots.
